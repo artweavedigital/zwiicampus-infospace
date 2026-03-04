@@ -1,4 +1,4 @@
-# README — InfoSpace (ZwiiCampus)
+# README — InfoSpace (ZwiiCampus et zwiicms)
 
 ## À quoi sert InfoSpace ?
 
@@ -151,4 +151,5 @@ Vérifie :
 InfoSpace, c’est l’outil qui manquait quand on veut que l’information circule **vite**, reste **accessible**, et puisse être **confirmée** quand c’est nécessaire — sans transformer le site en mur de textes ni dépendre uniquement des emails.
 
 ------
+
 
